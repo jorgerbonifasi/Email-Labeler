@@ -5762,5 +5762,22 @@
     "applied_label_name": "Other/Eventos",
     "accepted": true,
     "timestamp": "2026-11-28T16:27:51"
+  },
+  {
+    "sender_domain": "caminoways.com",
+    "subject_keywords": [
+      "walk",
+      "more",
+      "save",
+      "more",
+      "enjoy",
+      "off",
+      "black",
+      "friday"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-11-29T16:34:46"
   }
 ]
