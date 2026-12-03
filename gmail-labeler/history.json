@@ -5779,5 +5779,22 @@
     "applied_label_name": "Travel",
     "accepted": true,
     "timestamp": "2026-11-29T16:34:46"
+  },
+  {
+    "sender_domain": "gmail.com",
+    "subject_keywords": [
+      "accepted",
+      "jigitz",
+      "koko",
+      "fri",
+      "feb",
+      "jorgerbonifasi",
+      "gmail",
+      "com"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "timestamp": "2026-12-03T09:32:52"
   }
 ]
