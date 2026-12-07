@@ -5796,5 +5796,21 @@
     "applied_label_name": "Other/Eventos",
     "accepted": true,
     "timestamp": "2026-12-03T09:32:52"
+  },
+  {
+    "sender_domain": "retail.three.co.uk",
+    "subject_keywords": [
+      "three",
+      "store",
+      "strand",
+      "pos",
+      "receipt",
+      "myxwe",
+      "w"
+    ],
+    "suggested_label_name": "Services/Phone",
+    "applied_label_name": "Services/Phone",
+    "accepted": true,
+    "timestamp": "2026-12-07T21:06:03"
   }
 ]
