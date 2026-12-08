@@ -5812,5 +5812,72 @@
     "applied_label_name": "Services/Phone",
     "accepted": true,
     "timestamp": "2026-12-07T21:06:03"
+  },
+  {
+    "sender_domain": "canonburyheights.co.uk",
+    "subject_keywords": [
+      "flat",
+      "canonbury",
+      "heights",
+      "west"
+    ],
+    "suggested_label_name": "Other/Real Estate",
+    "applied_label_name": "Other/Real Estate",
+    "accepted": true,
+    "timestamp": "2026-12-08T19:51:26"
+  },
+  {
+    "sender_domain": "canonburyheights.co.uk",
+    "subject_keywords": [
+      "flat",
+      "canonbury",
+      "heights",
+      "west"
+    ],
+    "suggested_label_name": "Other/Real Estate",
+    "applied_label_name": "Other/Real Estate",
+    "accepted": true,
+    "timestamp": "2026-12-08T19:51:30"
+  },
+  {
+    "sender_domain": "greenandfortune.co.uk",
+    "subject_keywords": [
+      "table",
+      "friday",
+      "dec"
+    ],
+    "suggested_label_name": "Other/Food & Dining",
+    "applied_label_name": "Other/Food & Dining",
+    "accepted": true,
+    "timestamp": "2026-12-08T19:51:32"
+  },
+  {
+    "sender_domain": "kaboodle.co.uk",
+    "subject_keywords": [
+      "silverworks",
+      "island",
+      "booking",
+      "confirmation",
+      "swi"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-08T19:51:38"
+  },
+  {
+    "sender_domain": "domdolla.com",
+    "subject_keywords": [
+      "dom",
+      "dolla",
+      "london",
+      "presale",
+      "access",
+      "inside"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "timestamp": "2026-12-08T19:51:42"
   }
 ]
