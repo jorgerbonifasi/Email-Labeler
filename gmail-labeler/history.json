@@ -6062,5 +6062,51 @@
     "applied_label_name": "Travel",
     "accepted": true,
     "timestamp": "2026-12-12T00:55:31"
+  },
+  {
+    "sender_domain": "info.wifionboard.com",
+    "subject_keywords": [
+      "here",
+      "s",
+      "air",
+      "canada",
+      "receipt",
+      "order",
+      "ssac"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-12T13:48:32"
+  },
+  {
+    "sender_domain": "info.aircanada.com",
+    "subject_keywords": [
+      "air",
+      "canada",
+      "flight",
+      "now",
+      "boarding"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-12T13:48:36"
+  },
+  {
+    "sender_domain": "info.aircanada.com",
+    "subject_keywords": [
+      "baggage",
+      "will",
+      "available",
+      "pickup",
+      "guatemala",
+      "city",
+      "gua"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-12T13:48:38"
   }
 ]
