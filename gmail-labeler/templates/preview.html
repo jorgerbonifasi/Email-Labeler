@@ -115,6 +115,7 @@
     .col-subject { width: 22%; }
     .col-label   { width: 16%; }
     .col-conf    { width: 7%; text-align: center; }
+    .col-archive { width: 9%; text-align: center; }
     .col-reason  { /* auto */ }
 
     .cell-clamp {
@@ -239,6 +240,7 @@
             <th class="col-subject">Subject</th>
             <th class="col-label">Suggested Label</th>
             <th class="col-conf">Confidence</th>
+            <th class="col-archive" title="Mark this email and all future emails from this domain as read and archive them">Read &amp; archive</th>
             <th class="col-reason">Reasoning</th>
           </tr>
         </thead>
@@ -327,6 +329,9 @@
       <td class="col-conf">
         ${has ? `<span class="conf-pill ${pillClass}">${conf}%</span>` : ''}
       </td>
+      <td class="col-archive">
+        ${has ? `<input type="checkbox" class="archive-check" data-idx="${idx}" data-domain="${esc(domainOf(item.sender))}" title="Always mark as read &amp; archive @${esc(domainOf(item.sender))}">` : ''}
+      </td>
       <td class="col-reason">
         ${has
           ? `<span class="reasoning">${esc(s.reasoning)}</span>`
@@ -376,6 +381,13 @@
         return;
       }
     }
+    if (e.target.classList.contains('archive-check')) {
+      // Keep every row from the same domain in step, since the rule is per domain
+      const domain = e.target.dataset.domain;
+      document.querySelectorAll('.archive-check').forEach(cb => {
+        if (cb.dataset.domain === domain) cb.checked = e.target.checked;
+      });
+    }
     if (e.target.classList.contains('row-check')) syncCount();
   });
 
@@ -397,11 +409,13 @@
       const idx  = parseInt(cb.dataset.idx);
       const item = DATA[idx];
       const orig = originalLabels[idx] || {};
+      const archiveCb = document.querySelector(`.archive-check[data-idx="${idx}"]`);
       selected.push({
         id:                  item.id,
         label_id:            item.suggestion.label_id,
         label_name:          item.suggestion.label_name,
         original_label_name: orig.label_name || item.suggestion.label_name,
+        archive:             !!(archiveCb && archiveCb.checked),
       });
     });
 
@@ -442,6 +456,11 @@
       document.getElementById('confirmation').innerHTML =
         '<p style="color:#6b7280;margin-top:3rem">Server stopped. You can close this tab.</p>';
     }, 900);
+  }
+
+  function domainOf(sender) {
+    const m = String(sender ?? '').match(/@([\w.\-]+)/);
+    return m ? m[1].toLowerCase() : '';
   }
 
   // ── HTML escape ───────────────────────────────────────────────────────────

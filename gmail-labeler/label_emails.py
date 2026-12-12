@@ -319,12 +319,16 @@ def apply_labels():
 
     for item in selected:
         try:
+            archive = bool(item.get("archive"))
+            modify_body = {"addLabelIds": [item["label_id"]]}
+            if archive:
+                modify_body["removeLabelIds"] = ["INBOX", "UNREAD"]
             for attempt in range(3):
                 try:
                     _gmail_service.users().messages().modify(
                         userId="me",
                         id=item["id"],
-                        body={"addLabelIds": [item["label_id"]]},
+                        body=modify_body,
                     ).execute()
                     break
                 except Exception:
@@ -344,6 +348,7 @@ def apply_labels():
                 "suggested_label_name": original_name,
                 "applied_label_name": applied_name,
                 "accepted": accepted,
+                "mark_read_archive": archive,
                 "timestamp": time.strftime("%Y-%m-%dT%H:%M:%S"),
             })
         except Exception as exc:

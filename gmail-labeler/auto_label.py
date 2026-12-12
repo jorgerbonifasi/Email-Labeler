@@ -282,6 +282,16 @@ def build_domain_rules(history: list) -> dict:
     return rules
 
 
+def build_archive_domains(history: list) -> set:
+    """Domains whose most recent manual decision asked for mark-as-read + archive."""
+    flags: dict[str, bool] = {}
+    for entry in history:
+        domain = entry.get("sender_domain", "")
+        if domain and "mark_read_archive" in entry:
+            flags[domain] = bool(entry["mark_read_archive"])
+    return {d for d, on in flags.items() if on}
+
+
 # ── Main ──────────────────────────────────────────────────────────────────────
 
 def main():
@@ -297,9 +307,12 @@ def main():
         print("No domains with a clear majority label yet — keep using label_emails.py.")
         return
 
+    archive_domains = build_archive_domains(history)
+
     print(f"Auto-label rules ({len(rules)} domain(s)):")
     for domain, label in sorted(rules.items()):
-        print(f"  @{domain}  →  {label}")
+        suffix = "  (mark read + archive)" if domain in archive_domains else ""
+        print(f"  @{domain}  →  {label}{suffix}")
 
     api_key = os.getenv("ANTHROPIC_API_KEY")
     claude_client = anthropic.Anthropic(api_key=api_key) if api_key else None
@@ -388,13 +401,18 @@ def main():
             skipped_no_label += 1
             continue
 
+        archive = domain in archive_domains
+        modify_body = {"addLabelIds": [label_id]}
+        if archive:
+            modify_body["removeLabelIds"] = ["INBOX", "UNREAD"]
+
         try:
             for attempt in range(3):
                 try:
                     service.users().messages().modify(
                         userId="me",
                         id=msg["id"],
-                        body={"addLabelIds": [label_id]},
+                        body=modify_body,
                     ).execute()
                     break
                 except Exception:
@@ -402,7 +420,8 @@ def main():
                         raise
                     time.sleep(1.5 ** attempt)
 
-            print(f"  + @{domain}: \"{subject[:60]}\"  →  {label_name}")
+            note = "  (read + archived)" if archive else ""
+            print(f"  + @{domain}: \"{subject[:60]}\"  →  {label_name}{note}")
             applied += 1
         except Exception as exc:
             print(f"  ! Error labeling {msg['id']}: {exc}")
