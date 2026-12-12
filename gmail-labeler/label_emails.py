@@ -169,7 +169,7 @@ def fetch_unlabeled_inbox(service, user_label_ids: set, max_results: int = 200) 
         if page_token:
             kwargs["pageToken"] = page_token
 
-        resp = service.users().messages().list(**kwargs).execute()
+        resp = service.users().messages().list(**kwargs).execute(num_retries=3)
         messages = resp.get("messages", [])
         if not messages:
             break
@@ -179,7 +179,7 @@ def fetch_unlabeled_inbox(service, user_label_ids: set, max_results: int = 200) 
                 break
             msg = service.users().messages().get(
                 userId="me", id=ref["id"], format="full"
-            ).execute()
+            ).execute(num_retries=3)
             if not (set(msg.get("labelIds", [])) & user_label_ids):
                 emails.append(msg)
 
