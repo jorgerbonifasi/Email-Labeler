@@ -6028,5 +6028,39 @@
     "applied_label_name": "Shop/Online Services",
     "accepted": true,
     "timestamp": "2026-12-09T22:52:20"
+  },
+  {
+    "sender_domain": "acinfo.aircanada.com",
+    "subject_keywords": [
+      "check",
+      "confirmation",
+      "trip",
+      "guatemala",
+      "city",
+      "booking",
+      "reference",
+      "ral"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-12T00:55:29"
+  },
+  {
+    "sender_domain": "acinfo.aircanada.com",
+    "subject_keywords": [
+      "check",
+      "confirmation",
+      "trip",
+      "guatemala",
+      "city",
+      "booking",
+      "reference",
+      "ral"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-12T00:55:31"
   }
 ]
