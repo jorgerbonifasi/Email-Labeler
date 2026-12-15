@@ -6108,5 +6108,135 @@
     "applied_label_name": "Travel",
     "accepted": true,
     "timestamp": "2026-12-12T13:48:38"
+  },
+  {
+    "sender_domain": "chekin.com",
+    "subject_keywords": [
+      "check",
+      "online",
+      "disponible",
+      "para",
+      "tu",
+      "reserva",
+      "en",
+      "hotel"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-15T04:09:27"
+  },
+  {
+    "sender_domain": "amenitiz.io",
+    "subject_keywords": [
+      "completa",
+      "tu",
+      "check",
+      "online",
+      "en",
+      "hotel",
+      "lotus",
+      "placida"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-15T04:09:29"
+  },
+  {
+    "sender_domain": "pazoarreten.es",
+    "subject_keywords": [
+      "solicitud",
+      "de",
+      "reserva",
+      "del",
+      "pazo",
+      "d",
+      "arreten"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-15T04:09:32"
+  },
+  {
+    "sender_domain": "simplebooking.it",
+    "subject_keywords": [
+      "hotel",
+      "r",
+      "as",
+      "bajas",
+      "booking",
+      "confirmation"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-15T04:09:34"
+  },
+  {
+    "sender_domain": "pousadasdecompostela.com",
+    "subject_keywords": [
+      "hotel",
+      "virxe",
+      "da",
+      "cerca",
+      "confirmaci",
+      "n",
+      "de",
+      "reserva"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-15T04:09:36"
+  },
+  {
+    "sender_domain": "pilgrim.es",
+    "subject_keywords": [
+      "camino",
+      "de",
+      "santiago",
+      "c",
+      "pilgrim"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-15T04:09:39"
+  },
+  {
+    "sender_domain": "surveys.aircanada.com",
+    "subject_keywords": [
+      "air",
+      "canada",
+      "would",
+      "like",
+      "hear",
+      "from",
+      "air",
+      "canada"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-15T04:09:45"
+  },
+  {
+    "sender_domain": "isembard.com",
+    "subject_keywords": [
+      "accepted",
+      "cleaning",
+      "london",
+      "flat",
+      "tue",
+      "dec",
+      "am",
+      "am"
+    ],
+    "suggested_label_name": "Other/Real Estate",
+    "applied_label_name": "Other/Real Estate",
+    "accepted": true,
+    "timestamp": "2026-12-15T04:09:47"
   }
 ]
