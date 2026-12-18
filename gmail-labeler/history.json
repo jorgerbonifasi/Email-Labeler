@@ -6238,5 +6238,22 @@
     "applied_label_name": "Other/Real Estate",
     "accepted": true,
     "timestamp": "2026-12-15T04:09:47"
+  },
+  {
+    "sender_domain": "houstonmethodist.org",
+    "subject_keywords": [
+      "external",
+      "possible",
+      "air",
+      "ambulance",
+      "from",
+      "guatemala",
+      "patient",
+      "ana"
+    ],
+    "suggested_label_name": "Familia/Bonifasi",
+    "applied_label_name": "Familia/Bonifasi",
+    "accepted": true,
+    "timestamp": "2026-12-18T14:28:58"
   }
 ]
