@@ -259,6 +259,14 @@ def classify_with_claude(client, system_prompt: str, labels: list, history: list
     return parse_claude_response(resp.content[0].text)
 
 
+# Senders whose domain says nothing about the content, so they never get a domain rule
+SHARED_DOMAINS = {
+    "google.com", "gmail.com", "googlemail.com", "outlook.com", "hotmail.com",
+    "live.com", "icloud.com", "me.com", "yahoo.com", "aol.com",
+    "protonmail.com", "proton.me",
+}
+
+
 def build_domain_rules(history: list) -> dict:
     """Return {domain: label_name} for domains with a strict majority label (>50%).
 
@@ -270,7 +278,7 @@ def build_domain_rules(history: list) -> dict:
     for entry in history:
         domain = entry.get("sender_domain", "")
         label = entry.get("applied_label_name", "")
-        if domain and label:
+        if domain and label and domain not in SHARED_DOMAINS:
             domain_counts.setdefault(domain, Counter())[label] += 1
 
     rules = {}
