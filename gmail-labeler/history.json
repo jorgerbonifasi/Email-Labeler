@@ -6255,5 +6255,59 @@
     "applied_label_name": "Familia/Bonifasi",
     "accepted": true,
     "timestamp": "2026-12-18T14:28:58"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "enjoying",
+      "lyft",
+      "share",
+      "discounts",
+      "friends"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-26T14:31:37"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "turn",
+      "rides",
+      "into",
+      "rewards"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-26T14:31:44"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ride",
+      "jose",
+      "luis",
+      "december"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-26T14:31:49"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "lyft",
+      "go",
+      "get",
+      "up",
+      "month"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-26T14:31:51"
   }
 ]
