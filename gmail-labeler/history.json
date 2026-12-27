@@ -6309,5 +6309,53 @@
     "applied_label_name": "Services/Transport & Food Delivery",
     "accepted": true,
     "timestamp": "2026-12-26T14:31:51"
+  },
+  {
+    "sender_domain": "gmail.com",
+    "subject_keywords": [
+      "prueba",
+      "reserva",
+      "confirmada",
+      "casa",
+      "club",
+      "s",
+      "bado",
+      "de"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "timestamp": "2026-12-27T14:55:45"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "earn",
+      "lyft",
+      "credits",
+      "while",
+      "ride"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-27T14:55:50"
+  },
+  {
+    "sender_domain": "correo.vecindarioapp.com",
+    "subject_keywords": [
+      "prueba",
+      "condominio",
+      "los",
+      "robles",
+      "recibo",
+      "de",
+      "noviembre",
+      "casa"
+    ],
+    "suggested_label_name": "Other/Real Estate/Bills & Utilities",
+    "applied_label_name": "Other/Real Estate/Bills & Utilities",
+    "accepted": true,
+    "timestamp": "2026-12-27T14:56:11"
   }
 ]
