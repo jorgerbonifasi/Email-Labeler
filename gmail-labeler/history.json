@@ -6357,5 +6357,41 @@
     "applied_label_name": "Other/Real Estate/Bills & Utilities",
     "accepted": true,
     "timestamp": "2026-12-27T14:56:11"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ride",
+      "mohammad",
+      "december"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-28T18:16:05"
+  },
+  {
+    "sender_domain": "account.meta.com",
+    "subject_keywords": [
+      "did",
+      "just",
+      "create",
+      "passkey"
+    ],
+    "suggested_label_name": "Services/Social",
+    "applied_label_name": "Services/Social",
+    "accepted": true,
+    "timestamp": "2026-12-28T18:16:20"
+  },
+  {
+    "sender_domain": "facebookmail.com",
+    "subject_keywords": [
+      "security",
+      "code"
+    ],
+    "suggested_label_name": "Services/Social",
+    "applied_label_name": "Services/Social",
+    "accepted": true,
+    "timestamp": "2026-12-28T18:16:22"
   }
 ]
