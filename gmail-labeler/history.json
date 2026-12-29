@@ -6393,5 +6393,77 @@
     "applied_label_name": "Services/Social",
     "accepted": true,
     "timestamp": "2026-12-28T18:16:22"
+  },
+  {
+    "sender_domain": "roibackbackhotelengine.com",
+    "subject_keywords": [
+      "bessahotel",
+      "baixa",
+      "booking",
+      "confirmation",
+      "nr",
+      "phrurq"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-29T13:01:52"
+  },
+  {
+    "sender_domain": "roibackbackhotelengine.com",
+    "subject_keywords": [
+      "bessahotel",
+      "baixa",
+      "booking",
+      "confirmation",
+      "as",
+      "j",
+      "d",
+      "x"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-29T13:01:55"
+  },
+  {
+    "sender_domain": "waymo.com",
+    "subject_keywords": [
+      "take",
+      "first",
+      "waymo",
+      "ride",
+      "houston"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-29T13:01:59"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ride",
+      "chikita",
+      "december"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-29T13:02:05"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "send",
+      "friends",
+      "new",
+      "rider",
+      "discount"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-29T13:02:08"
   }
 ]
