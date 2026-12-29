@@ -290,14 +290,34 @@ def build_domain_rules(history: list) -> dict:
     return rules
 
 
-def build_archive_domains(history: list) -> set:
-    """Domains whose most recent manual decision asked for mark-as-read + archive."""
-    flags: dict[str, bool] = {}
+def _sender_address(sender: str) -> str:
+    m = re.search(r"[\w.+\-]+@[\w.\-]+", sender)
+    return m.group(0).lower() if m else ""
+
+
+def build_archive_senders(history: list) -> dict:
+    """{address: label_name} for exact senders whose latest manual decision asked
+    for mark-as-read + archive. A later decision without the flag removes the rule."""
+    senders: dict[str, str] = {}
     for entry in history:
-        domain = entry.get("sender_domain", "")
-        if domain and "mark_read_archive" in entry:
-            flags[domain] = bool(entry["mark_read_archive"])
-    return {d for d, on in flags.items() if on}
+        address = entry.get("sender_address", "")
+        if address and "mark_read_archive" in entry:
+            if entry["mark_read_archive"] and entry.get("applied_label_name"):
+                senders[address] = entry["applied_label_name"]
+            else:
+                senders.pop(address, None)
+    return senders
+
+
+def modify_message(service, msg_id: str, body: dict) -> None:
+    for attempt in range(3):
+        try:
+            service.users().messages().modify(userId="me", id=msg_id, body=body).execute()
+            return
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(1.5 ** attempt)
 
 
 # ── Main ──────────────────────────────────────────────────────────────────────
@@ -315,12 +335,15 @@ def main():
         print("No domains with a clear majority label yet — keep using label_emails.py.")
         return
 
-    archive_domains = build_archive_domains(history)
+    archive_senders = build_archive_senders(history)
 
     print(f"Auto-label rules ({len(rules)} domain(s)):")
     for domain, label in sorted(rules.items()):
-        suffix = "  (mark read + archive)" if domain in archive_domains else ""
-        print(f"  @{domain}  →  {label}{suffix}")
+        print(f"  @{domain}  →  {label}")
+    if archive_senders:
+        print(f"Read + archive rules ({len(archive_senders)} sender(s)):")
+        for address, label in sorted(archive_senders.items()):
+            print(f"  {address}  →  {label}")
 
     api_key = os.getenv("ANTHROPIC_API_KEY")
     claude_client = anthropic.Anthropic(api_key=api_key) if api_key else None
@@ -351,6 +374,26 @@ def main():
         sender  = _get_header(msg, "From")
         subject = _get_header(msg, "Subject") or "(No Subject)"
         domain  = _sender_domain(sender)
+        address = _sender_address(sender)
+
+        if address in archive_senders:
+            label_name = archive_senders[address]
+            label_id   = label_name_to_id.get(label_name)
+            if not label_id:
+                print(f"  Warning: label '{label_name}' not found in Gmail — skipping {address}")
+                skipped_no_label += 1
+                continue
+            try:
+                modify_message(service, msg["id"], {
+                    "addLabelIds": [label_id],
+                    "removeLabelIds": ["INBOX", "UNREAD"],
+                })
+                print(f"  + {address}: \"{subject[:60]}\"  →  {label_name}  (read + archived)")
+                applied += 1
+            except Exception as exc:
+                print(f"  ! Error labeling {msg['id']}: {exc}")
+                errors += 1
+            continue
 
         if domain not in rules:
             if claude_client:
@@ -409,27 +452,9 @@ def main():
             skipped_no_label += 1
             continue
 
-        archive = domain in archive_domains
-        modify_body = {"addLabelIds": [label_id]}
-        if archive:
-            modify_body["removeLabelIds"] = ["INBOX", "UNREAD"]
-
         try:
-            for attempt in range(3):
-                try:
-                    service.users().messages().modify(
-                        userId="me",
-                        id=msg["id"],
-                        body=modify_body,
-                    ).execute()
-                    break
-                except Exception:
-                    if attempt == 2:
-                        raise
-                    time.sleep(1.5 ** attempt)
-
-            note = "  (read + archived)" if archive else ""
-            print(f"  + @{domain}: \"{subject[:60]}\"  →  {label_name}{note}")
+            modify_message(service, msg["id"], {"addLabelIds": [label_id]})
+            print(f"  + @{domain}: \"{subject[:60]}\"  →  {label_name}")
             applied += 1
         except Exception as exc:
             print(f"  ! Error labeling {msg['id']}: {exc}")

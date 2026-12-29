@@ -240,7 +240,7 @@
             <th class="col-subject">Subject</th>
             <th class="col-label">Suggested Label</th>
             <th class="col-conf">Confidence</th>
-            <th class="col-archive" title="Mark this email and all future emails from this domain as read and archive them">Read &amp; archive</th>
+            <th class="col-archive" title="Mark this email, and all future emails from this exact sender address, as read and archive them">Read &amp; archive</th>
             <th class="col-reason">Reasoning</th>
           </tr>
         </thead>
@@ -330,7 +330,7 @@
         ${has ? `<span class="conf-pill ${pillClass}">${conf}%</span>` : ''}
       </td>
       <td class="col-archive">
-        ${has ? `<input type="checkbox" class="archive-check" data-idx="${idx}" data-domain="${esc(domainOf(item.sender))}" title="Always mark as read &amp; archive @${esc(domainOf(item.sender))}">` : ''}
+        ${has ? `<input type="checkbox" class="archive-check" data-idx="${idx}" data-address="${esc(addressOf(item.sender))}" title="Always mark as read &amp; archive ${esc(addressOf(item.sender))}">` : ''}
       </td>
       <td class="col-reason">
         ${has
@@ -382,10 +382,10 @@
       }
     }
     if (e.target.classList.contains('archive-check')) {
-      // Keep every row from the same domain in step, since the rule is per domain
-      const domain = e.target.dataset.domain;
+      // Keep every row from the same address in step, since the rule is per address
+      const address = e.target.dataset.address;
       document.querySelectorAll('.archive-check').forEach(cb => {
-        if (cb.dataset.domain === domain) cb.checked = e.target.checked;
+        if (cb.dataset.address === address) cb.checked = e.target.checked;
       });
     }
     if (e.target.classList.contains('row-check')) syncCount();
@@ -458,9 +458,9 @@
     }, 900);
   }
 
-  function domainOf(sender) {
-    const m = String(sender ?? '').match(/@([\w.\-]+)/);
-    return m ? m[1].toLowerCase() : '';
+  function addressOf(sender) {
+    const m = String(sender ?? '').match(/[\w.+\-]+@[\w.\-]+/);
+    return m ? m[0].toLowerCase() : '';
   }
 
   // ── HTML escape ───────────────────────────────────────────────────────────

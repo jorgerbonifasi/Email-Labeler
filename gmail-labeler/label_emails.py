@@ -60,6 +60,11 @@ def _sender_domain(sender: str) -> str:
     return m.group(1).lower() if m else ""
 
 
+def _sender_address(sender: str) -> str:
+    m = re.search(r"[\w.+\-]+@[\w.\-]+", sender)
+    return m.group(0).lower() if m else ""
+
+
 _STOP_WORDS = {
     "the", "a", "an", "is", "in", "on", "at", "to", "for", "of",
     "and", "or", "your", "you", "re", "be", "has", "have", "with",
@@ -344,6 +349,7 @@ def apply_labels():
 
             history_entries.append({
                 "sender_domain": _sender_domain(email_data.get("sender", "")),
+                "sender_address": _sender_address(email_data.get("sender", "")),
                 "subject_keywords": _subject_keywords(email_data.get("subject", "")),
                 "suggested_label_name": original_name,
                 "applied_label_name": applied_name,
