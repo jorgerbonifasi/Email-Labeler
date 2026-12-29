@@ -6342,23 +6342,6 @@
     "timestamp": "2026-12-27T14:55:50"
   },
   {
-    "sender_domain": "correo.vecindarioapp.com",
-    "subject_keywords": [
-      "prueba",
-      "condominio",
-      "los",
-      "robles",
-      "recibo",
-      "de",
-      "noviembre",
-      "casa"
-    ],
-    "suggested_label_name": "Other/Real Estate/Bills & Utilities",
-    "applied_label_name": "Other/Real Estate/Bills & Utilities",
-    "accepted": true,
-    "timestamp": "2026-12-27T14:56:11"
-  },
-  {
     "sender_domain": "icloud.com",
     "subject_keywords": [
       "ride",
