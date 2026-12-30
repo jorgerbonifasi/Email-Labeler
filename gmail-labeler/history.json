@@ -6431,5 +6431,68 @@
     "applied_label_name": "Services/Transport & Food Delivery",
     "accepted": true,
     "timestamp": "2026-12-29T13:02:08"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ring",
+      "free",
+      "month",
+      "lyft",
+      "go"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-30T15:37:52"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ride",
+      "eloy",
+      "december"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-30T15:37:54"
+  },
+  {
+    "sender_domain": "bessahotel.com",
+    "subject_keywords": [
+      "how",
+      "arrive",
+      "bessahotel",
+      "baixa"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-30T15:37:56"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ride",
+      "brendan",
+      "december"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-30T15:37:59"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ride",
+      "hugo",
+      "december"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-30T15:38:01"
   }
 ]
