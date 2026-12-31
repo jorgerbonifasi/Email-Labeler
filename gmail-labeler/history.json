@@ -6494,5 +6494,59 @@
     "applied_label_name": "Services/Transport & Food Delivery",
     "accepted": true,
     "timestamp": "2026-12-30T15:38:01"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "let",
+      "s",
+      "get",
+      "off",
+      "ride",
+      "referring",
+      "friend"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-31T15:51:02"
+  },
+  {
+    "sender_domain": "vodafone.com",
+    "subject_keywords": [
+      "important",
+      "here",
+      "s",
+      "contract",
+      "summary"
+    ],
+    "suggested_label_name": "Services/Phone",
+    "applied_label_name": "Services/Phone",
+    "accepted": true,
+    "timestamp": "2026-12-31T15:51:04"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ride",
+      "corey",
+      "december"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-31T15:51:10"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ride",
+      "alexander",
+      "december"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-31T15:51:12"
   }
 ]
