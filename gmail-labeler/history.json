@@ -6548,5 +6548,17 @@
     "applied_label_name": "Services/Transport & Food Delivery",
     "accepted": true,
     "timestamp": "2026-12-31T15:51:12"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ride",
+      "omar",
+      "december"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2027-01-01T16:11:09"
   }
 ]
