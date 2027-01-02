@@ -6560,5 +6560,2017 @@
     "applied_label_name": "Services/Transport & Food Delivery",
     "accepted": true,
     "timestamp": "2027-01-01T16:11:09"
+  },
+  {
+    "sender_domain": "github.com",
+    "subject_keywords": [
+      "jorgerbonifasi",
+      "email",
+      "labeler",
+      "run",
+      "failed",
+      "auto",
+      "label",
+      "gmail"
+    ],
+    "suggested_label_name": "Other/Apps Script",
+    "applied_label_name": "Other/Apps Script",
+    "accepted": true,
+    "timestamp": "2026-11-22T09:53:46"
+  },
+  {
+    "sender_domain": "gmail.com",
+    "subject_keywords": [
+      "thanks",
+      "coming",
+      "our",
+      "first",
+      "cheese",
+      "wine",
+      "night"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "timestamp": "2026-11-22T09:53:46"
+  },
+  {
+    "sender_domain": "recurrente.com",
+    "subject_keywords": [
+      "intro",
+      "jorge",
+      "bonifasi",
+      "sales",
+      "recurrente"
+    ],
+    "suggested_label_name": "Familia/Bonifasi",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": false,
+    "timestamp": "2026-11-23T22:01:58"
+  },
+  {
+    "sender_domain": "recurrente.com",
+    "subject_keywords": [
+      "intro",
+      "jorge",
+      "bonifasi",
+      "sales",
+      "recurrente"
+    ],
+    "suggested_label_name": "Familia/Bonifasi",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": false,
+    "timestamp": "2026-11-23T22:01:58"
+  },
+  {
+    "sender_domain": "membership.globalblue.com",
+    "subject_keywords": [
+      "welcome",
+      "global",
+      "blue",
+      "membership"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Travel",
+    "accepted": false,
+    "timestamp": "2026-11-23T22:01:59"
+  },
+  {
+    "sender_domain": "purchases.globalblue.com",
+    "subject_keywords": [
+      "su",
+      "tax",
+      "free",
+      "form",
+      "ha",
+      "sido",
+      "validado"
+    ],
+    "suggested_label_name": "will-return-request",
+    "applied_label_name": "Travel",
+    "accepted": false,
+    "timestamp": "2026-11-23T22:01:59"
+  },
+  {
+    "sender_domain": "ereceipts.co.uk",
+    "subject_keywords": [
+      "ereceipt",
+      "from",
+      "global",
+      "blue",
+      "by",
+      "shift"
+    ],
+    "suggested_label_name": "Finances/UK",
+    "applied_label_name": "Travel",
+    "accepted": false,
+    "timestamp": "2026-11-23T22:02:00"
+  },
+  {
+    "sender_domain": "comofootball.com",
+    "subject_keywords": [
+      "como",
+      "passport",
+      "qr",
+      "code"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop",
+    "accepted": false,
+    "timestamp": "2026-11-23T22:02:00"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "last",
+      "chance",
+      "black",
+      "friday",
+      "ends",
+      "midnight"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:06"
+  },
+  {
+    "sender_domain": "email.hydeparkwinterwonderland.com",
+    "subject_keywords": [
+      "thanks",
+      "booking",
+      "jorge",
+      "add",
+      "more",
+      "magic",
+      "visit"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:06"
+  },
+  {
+    "sender_domain": "caminoways.com",
+    "subject_keywords": [
+      "black",
+      "friday",
+      "deal",
+      "off",
+      "next",
+      "unforgettable",
+      "journey",
+      "ref"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:07"
+  },
+  {
+    "sender_domain": "service.seetickets.com",
+    "subject_keywords": [
+      "important",
+      "information",
+      "winter",
+      "wonderland",
+      "order",
+      "ref"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:07"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "free",
+      "shipping",
+      "final",
+      "day",
+      "runlimited",
+      "cyber",
+      "monday"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:08"
+  },
+  {
+    "sender_domain": "updates.deliveroo.com",
+    "subject_keywords": [
+      "treat",
+      "today",
+      "off"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:08"
+  },
+  {
+    "sender_domain": "ml.store.uniqlo.com",
+    "subject_keywords": [
+      "thanks",
+      "purchase",
+      "here",
+      "s",
+      "e",
+      "receipt"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:09"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "receipt",
+      "order"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:09"
+  },
+  {
+    "sender_domain": "staqlabalert.com",
+    "subject_keywords": [
+      "mophie",
+      "travel",
+      "charger",
+      "pack",
+      "now",
+      "available"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:09"
+  },
+  {
+    "sender_domain": "fundesa.org.gt",
+    "subject_keywords": [
+      "presentaci",
+      "n",
+      "de",
+      "resultados",
+      "icl",
+      "ndice",
+      "de",
+      "competitividad"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:10"
+  },
+  {
+    "sender_domain": "ml.store.uniqlo.com",
+    "subject_keywords": [
+      "invoice",
+      "here"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "timestamp": "2026-11-30T19:46:10"
+  },
+  {
+    "sender_domain": "email.hydeparkwinterwonderland.com",
+    "subject_keywords": [
+      "jorge",
+      "important",
+      "info",
+      "ahead",
+      "visit",
+      "hyde",
+      "park",
+      "winter"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "timestamp": "2026-12-04T13:13:45"
+  },
+  {
+    "sender_domain": "email.axs.com",
+    "subject_keywords": [
+      "don",
+      "t",
+      "miss",
+      "chance",
+      "see",
+      "billie",
+      "jean",
+      "king"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "timestamp": "2026-12-04T13:13:45"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "rundown"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "timestamp": "2026-12-04T13:13:46"
+  },
+  {
+    "sender_domain": "updates.deliveroo.com",
+    "subject_keywords": [
+      "off",
+      "waiting"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "timestamp": "2026-12-04T13:13:46"
+  },
+  {
+    "sender_domain": "recurrente.com",
+    "subject_keywords": [
+      "intro",
+      "jorge",
+      "bonifasi",
+      "sales",
+      "recurrente"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Work/Personal",
+    "accepted": false,
+    "timestamp": "2026-12-04T13:13:47"
+  },
+  {
+    "sender_domain": "comunicaciones.iberia.com",
+    "subject_keywords": [
+      "are",
+      "offering",
+      "refreshments",
+      "while",
+      "wait",
+      "flight"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-04T13:13:47"
+  },
+  {
+    "sender_domain": "recurrente.com",
+    "subject_keywords": [
+      "invitation",
+      "jorge",
+      "bonifasi",
+      "recurrente",
+      "thu",
+      "dec",
+      "pm",
+      "pm"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Work/Personal",
+    "accepted": false,
+    "timestamp": "2026-12-04T13:13:48"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "team",
+      "picks",
+      "shop",
+      "raif",
+      "s",
+      "current",
+      "favourites"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "timestamp": "2026-12-04T13:13:48"
+  },
+  {
+    "sender_domain": "eventim.co.uk",
+    "subject_keywords": [
+      "hello",
+      "live",
+      "event",
+      "journey",
+      "starts",
+      "here"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "timestamp": "2026-12-04T13:13:48"
+  },
+  {
+    "sender_domain": "heytea-uk.com",
+    "subject_keywords": [
+      "heytea",
+      "sparks",
+      "are",
+      "expiring",
+      "soon"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Other/Food & Dining",
+    "accepted": false,
+    "timestamp": "2026-12-04T13:13:49"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "december",
+      "runlimited"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "timestamp": "2026-12-04T13:13:49"
+  },
+  {
+    "sender_domain": "domdolla.com",
+    "subject_keywords": [
+      "dom",
+      "dolla",
+      "london",
+      "reminder",
+      "set"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "timestamp": "2026-12-04T13:13:50"
+  },
+  {
+    "sender_domain": "service.seetickets.com",
+    "subject_keywords": [
+      "important",
+      "information",
+      "winter",
+      "wonderland",
+      "order",
+      "ref"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "timestamp": "2026-12-04T13:13:50"
+  },
+  {
+    "sender_domain": "recurrente.com",
+    "subject_keywords": [
+      "intro",
+      "jorge",
+      "bonifasi",
+      "sales",
+      "recurrente"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Work/Personal",
+    "accepted": false,
+    "timestamp": "2026-12-04T13:13:50"
+  },
+  {
+    "sender_domain": "southbankcentre.co.uk",
+    "subject_keywords": [
+      "culture",
+      "fix"
+    ],
+    "suggested_label_name": "Other/Arts",
+    "applied_label_name": "Other/Arts",
+    "accepted": true,
+    "timestamp": "2026-12-05T12:37:29"
+  },
+  {
+    "sender_domain": "supabase.com",
+    "subject_keywords": [
+      "payment",
+      "received",
+      "supabase",
+      "pte",
+      "ltd",
+      "invoice",
+      "xgagae"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "timestamp": "2026-12-05T12:37:29"
+  },
+  {
+    "sender_domain": "caminoways.com",
+    "subject_keywords": [
+      "camino",
+      "proposal",
+      "updated",
+      "ref",
+      "cwx",
+      "jorgericardobonifasileal"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "timestamp": "2026-12-05T12:37:30"
+  },
+  {
+    "sender_domain": "gmail.com",
+    "subject_keywords": [
+      "accepted",
+      "dom",
+      "dolla",
+      "presale",
+      "opens",
+      "tue",
+      "dec",
+      "am"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "timestamp": "2026-12-05T12:37:30"
+  },
+  {
+    "sender_domain": "github.com",
+    "subject_keywords": [
+      "jorgerbonifasi",
+      "rancho",
+      "reservas",
+      "notify",
+      "mar",
+      "andrea",
+      "every",
+      "approved"
+    ],
+    "suggested_label_name": "Other/Automations",
+    "applied_label_name": "Other/Automations",
+    "accepted": true,
+    "timestamp": "2026-12-05T12:37:30"
+  },
+  {
+    "sender_domain": "vercel.com",
+    "subject_keywords": [
+      "passkey",
+      "created"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T14:38:03"
+  },
+  {
+    "sender_domain": "vercel.com",
+    "subject_keywords": [
+      "two",
+      "factor",
+      "authentication",
+      "successfully",
+      "enabled"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T14:38:04"
+  },
+  {
+    "sender_domain": "vercel.com",
+    "subject_keywords": [
+      "vercel",
+      "security",
+      "code"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T14:38:05"
+  },
+  {
+    "sender_domain": "express.medallia.com",
+    "subject_keywords": [
+      "need",
+      "help"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:06"
+  },
+  {
+    "sender_domain": "ukem.theory.com",
+    "subject_keywords": [
+      "trouser",
+      "edit"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:08"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "just",
+      "landed",
+      "adidas",
+      "y",
+      "adios",
+      "pro"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:09"
+  },
+  {
+    "sender_domain": "intelligencesquared.com",
+    "subject_keywords": [
+      "selling",
+      "fast",
+      "geoffrey",
+      "hinton",
+      "meets",
+      "yuval",
+      "noah",
+      "harari"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Eventos",
+    "accepted": false,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:10"
+  },
+  {
+    "sender_domain": "t.theory.com",
+    "subject_keywords": [
+      "sales",
+      "receipt"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T14:38:12"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "serious",
+      "gifts",
+      "jokes"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:13"
+  },
+  {
+    "sender_domain": "em.journeys.com",
+    "subject_keywords": [
+      "giftmas",
+      "savings",
+      "starts",
+      "now"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:14"
+  },
+  {
+    "sender_domain": "email.hydeparkwinterwonderland.com",
+    "subject_keywords": [
+      "jorge",
+      "share",
+      "thoughts",
+      "chance",
+      "win",
+      "amazon",
+      "voucher"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:16"
+  },
+  {
+    "sender_domain": "intelligencesquared.com",
+    "subject_keywords": [
+      "new",
+      "barbara",
+      "kingsolver",
+      "maggie",
+      "o",
+      "farrell",
+      "live"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:17"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "serious",
+      "gifts",
+      "jokes"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:18"
+  },
+  {
+    "sender_domain": "thehawksnest.co.uk",
+    "subject_keywords": [
+      "review",
+      "hawk",
+      "s",
+      "nest",
+      "order",
+      "us",
+      "c",
+      "uaij"
+    ],
+    "suggested_label_name": "Other/Food & Dining",
+    "applied_label_name": "Other/Food & Dining",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T14:38:19"
+  },
+  {
+    "sender_domain": "thehawksnest.co.uk",
+    "subject_keywords": [
+      "ve",
+      "got",
+      "order",
+      "yuh",
+      "hawk",
+      "s",
+      "nest"
+    ],
+    "suggested_label_name": "Other/Food & Dining",
+    "applied_label_name": "Other/Food & Dining",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T14:38:20"
+  },
+  {
+    "sender_domain": "thehawksnest.co.uk",
+    "subject_keywords": [
+      "ve",
+      "got",
+      "order",
+      "yuh",
+      "hawk",
+      "s",
+      "nest"
+    ],
+    "suggested_label_name": "Other/Food & Dining",
+    "applied_label_name": "Other/Food & Dining",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T14:38:22"
+  },
+  {
+    "sender_domain": "ba.com",
+    "subject_keywords": [
+      "recent",
+      "flight",
+      "british",
+      "airways"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T14:38:23"
+  },
+  {
+    "sender_domain": "intelligencesquared.com",
+    "subject_keywords": [
+      "martin",
+      "wolf",
+      "joins",
+      "adam",
+      "tooze",
+      "west",
+      "lost",
+      "green"
+    ],
+    "suggested_label_name": "Services/News",
+    "applied_label_name": "Other/Eventos",
+    "accepted": false,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:24"
+  },
+  {
+    "sender_domain": "express.medallia.com",
+    "subject_keywords": [
+      "need",
+      "help"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:25"
+  },
+  {
+    "sender_domain": "trustpilot.com",
+    "subject_keywords": [
+      "jorge",
+      "bonifasi",
+      "experience",
+      "matters",
+      "thanks",
+      "sharing"
+    ],
+    "suggested_label_name": "Services/Phone",
+    "applied_label_name": "Services/Phone",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T14:38:26"
+  },
+  {
+    "sender_domain": "intelligencesquared.com",
+    "subject_keywords": [
+      "new",
+      "peter",
+      "frankopan",
+      "antarctica",
+      "seventh",
+      "continent"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Eventos",
+    "accepted": false,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:27"
+  },
+  {
+    "sender_domain": "email.hydeparkwinterwonderland.com",
+    "subject_keywords": [
+      "get",
+      "ready",
+      "jorge",
+      "final",
+      "essential",
+      "info",
+      "ahead",
+      "visit"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:29"
+  },
+  {
+    "sender_domain": "lockerinthecity.com.es",
+    "subject_keywords": [
+      "jorge",
+      "will",
+      "see",
+      "again"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:30"
+  },
+  {
+    "sender_domain": "lockerinthecity.info",
+    "subject_keywords": [
+      "informacion",
+      "de",
+      "tu",
+      "pedido"
+    ],
+    "suggested_label_name": "Services/Shipping & Print",
+    "applied_label_name": "Travel",
+    "accepted": false,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T14:38:31"
+  },
+  {
+    "sender_domain": "intelligencesquared.com",
+    "subject_keywords": [
+      "welcome",
+      "world",
+      "intelligence",
+      "squared"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T14:38:32"
+  },
+  {
+    "sender_domain": "vercel.com",
+    "subject_keywords": [
+      "passkey",
+      "created"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:22"
+  },
+  {
+    "sender_domain": "vercel.com",
+    "subject_keywords": [
+      "two",
+      "factor",
+      "authentication",
+      "successfully",
+      "enabled"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:23"
+  },
+  {
+    "sender_domain": "vercel.com",
+    "subject_keywords": [
+      "vercel",
+      "security",
+      "code"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:25"
+  },
+  {
+    "sender_domain": "express.medallia.com",
+    "subject_keywords": [
+      "need",
+      "help"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T20:03:26"
+  },
+  {
+    "sender_domain": "ukem.theory.com",
+    "subject_keywords": [
+      "trouser",
+      "edit"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T20:03:27"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "just",
+      "landed",
+      "adidas",
+      "y",
+      "adios",
+      "pro"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:28"
+  },
+  {
+    "sender_domain": "intelligencesquared.com",
+    "subject_keywords": [
+      "selling",
+      "fast",
+      "geoffrey",
+      "hinton",
+      "meets",
+      "yuval",
+      "noah",
+      "harari"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:29"
+  },
+  {
+    "sender_domain": "t.theory.com",
+    "subject_keywords": [
+      "sales",
+      "receipt"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:30"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "serious",
+      "gifts",
+      "jokes"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:31"
+  },
+  {
+    "sender_domain": "em.journeys.com",
+    "subject_keywords": [
+      "giftmas",
+      "savings",
+      "starts",
+      "now"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:32"
+  },
+  {
+    "sender_domain": "email.hydeparkwinterwonderland.com",
+    "subject_keywords": [
+      "jorge",
+      "share",
+      "thoughts",
+      "chance",
+      "win",
+      "amazon",
+      "voucher"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:33"
+  },
+  {
+    "sender_domain": "intelligencesquared.com",
+    "subject_keywords": [
+      "new",
+      "barbara",
+      "kingsolver",
+      "maggie",
+      "o",
+      "farrell",
+      "live"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:34"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "serious",
+      "gifts",
+      "jokes"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:35"
+  },
+  {
+    "sender_domain": "thehawksnest.co.uk",
+    "subject_keywords": [
+      "review",
+      "hawk",
+      "s",
+      "nest",
+      "order",
+      "us",
+      "c",
+      "uaij"
+    ],
+    "suggested_label_name": "Other/Food & Dining",
+    "applied_label_name": "Other/Food & Dining",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:36"
+  },
+  {
+    "sender_domain": "thehawksnest.co.uk",
+    "subject_keywords": [
+      "ve",
+      "got",
+      "order",
+      "yuh",
+      "hawk",
+      "s",
+      "nest"
+    ],
+    "suggested_label_name": "Other/Food & Dining",
+    "applied_label_name": "Other/Food & Dining",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:37"
+  },
+  {
+    "sender_domain": "thehawksnest.co.uk",
+    "subject_keywords": [
+      "ve",
+      "got",
+      "order",
+      "yuh",
+      "hawk",
+      "s",
+      "nest"
+    ],
+    "suggested_label_name": "Other/Food & Dining",
+    "applied_label_name": "Other/Food & Dining",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:38"
+  },
+  {
+    "sender_domain": "ba.com",
+    "subject_keywords": [
+      "recent",
+      "flight",
+      "british",
+      "airways"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:40"
+  },
+  {
+    "sender_domain": "intelligencesquared.com",
+    "subject_keywords": [
+      "martin",
+      "wolf",
+      "joins",
+      "adam",
+      "tooze",
+      "west",
+      "lost",
+      "green"
+    ],
+    "suggested_label_name": "Services/News",
+    "applied_label_name": "Services/News",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:41"
+  },
+  {
+    "sender_domain": "express.medallia.com",
+    "subject_keywords": [
+      "need",
+      "help"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-12T20:03:42"
+  },
+  {
+    "sender_domain": "trustpilot.com",
+    "subject_keywords": [
+      "jorge",
+      "bonifasi",
+      "experience",
+      "matters",
+      "thanks",
+      "sharing"
+    ],
+    "suggested_label_name": "Services/Phone",
+    "applied_label_name": "Services/Phone",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:43"
+  },
+  {
+    "sender_domain": "intelligencesquared.com",
+    "subject_keywords": [
+      "new",
+      "peter",
+      "frankopan",
+      "antarctica",
+      "seventh",
+      "continent"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:44"
+  },
+  {
+    "sender_domain": "email.hydeparkwinterwonderland.com",
+    "subject_keywords": [
+      "get",
+      "ready",
+      "jorge",
+      "final",
+      "essential",
+      "info",
+      "ahead",
+      "visit"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:45"
+  },
+  {
+    "sender_domain": "lockerinthecity.com.es",
+    "subject_keywords": [
+      "jorge",
+      "will",
+      "see",
+      "again"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:46"
+  },
+  {
+    "sender_domain": "lockerinthecity.info",
+    "subject_keywords": [
+      "informacion",
+      "de",
+      "tu",
+      "pedido"
+    ],
+    "suggested_label_name": "Services/Shipping & Print",
+    "applied_label_name": "Services/Shipping & Print",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:47"
+  },
+  {
+    "sender_domain": "intelligencesquared.com",
+    "subject_keywords": [
+      "welcome",
+      "world",
+      "intelligence",
+      "squared"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-12T20:03:48"
+  },
+  {
+    "sender_domain": "notices.perplexity.ai",
+    "subject_keywords": [
+      "updating",
+      "our",
+      "terms",
+      "service"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "timestamp": "2026-12-17T08:00:24"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "just",
+      "landed",
+      "runlimited",
+      "marathon",
+      "bib",
+      "win"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-21T13:16:24"
+  },
+  {
+    "sender_domain": "yotpo.com",
+    "subject_keywords": [
+      "chance",
+      "win",
+      "theory",
+      "gift",
+      "card"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-21T13:16:24"
+  },
+  {
+    "sender_domain": "langosteria.com",
+    "subject_keywords": [
+      "new",
+      "year",
+      "s",
+      "eve",
+      "langosteria"
+    ],
+    "suggested_label_name": "Other/Food & Dining",
+    "applied_label_name": "Other/Food & Dining",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-21T13:16:25"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "adios",
+      "pro",
+      "khaki",
+      "available",
+      "now"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-21T13:16:25"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "serious",
+      "gifts",
+      "jokes"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-21T13:16:26"
+  },
+  {
+    "sender_domain": "mail.interflora.dk",
+    "subject_keywords": [
+      "tak",
+      "din",
+      "bestilling"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-21T13:16:26"
+  },
+  {
+    "sender_domain": "m.spotify.com",
+    "subject_keywords": [
+      "take",
+      "control",
+      "queue",
+      "get",
+      "months",
+      "premium",
+      "us"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-21T13:16:27"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "spend",
+      "get",
+      "free",
+      "cadence",
+      "hydration",
+      "kit"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-21T13:16:27"
+  },
+  {
+    "sender_domain": "hilton.com",
+    "subject_keywords": [
+      "johanna",
+      "smidt",
+      "sodergard",
+      "shared",
+      "daily",
+      "travel",
+      "calendar"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-21T13:16:28"
+  },
+  {
+    "sender_domain": "roibackbackhotelengine.com",
+    "subject_keywords": [
+      "bessahotel",
+      "baixa",
+      "booking",
+      "confirmation",
+      "nr",
+      "phrurq"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:01"
+  },
+  {
+    "sender_domain": "roibackbackhotelengine.com",
+    "subject_keywords": [
+      "bessahotel",
+      "baixa",
+      "booking",
+      "confirmation",
+      "as",
+      "j",
+      "d",
+      "x"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:02"
+  },
+  {
+    "sender_domain": "yallavalhalla.com",
+    "subject_keywords": [
+      "merry",
+      "christmas",
+      "valhalla",
+      "family",
+      "six",
+      "weeks",
+      "go"
+    ],
+    "suggested_label_name": "Other/Eventos",
+    "applied_label_name": "Other/Eventos",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-29T07:10:02"
+  },
+  {
+    "sender_domain": "waymo.com",
+    "subject_keywords": [
+      "take",
+      "first",
+      "waymo",
+      "ride",
+      "houston"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:03"
+  },
+  {
+    "sender_domain": "github.com",
+    "subject_keywords": [
+      "jorgerbonifasi",
+      "habit",
+      "tracker",
+      "stop",
+      "time",
+      "date",
+      "fields",
+      "overlapping"
+    ],
+    "suggested_label_name": "Other/Automations",
+    "applied_label_name": "Other/Automations",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:03"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "ride",
+      "chikita",
+      "december"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:04"
+  },
+  {
+    "sender_domain": "icloud.com",
+    "subject_keywords": [
+      "send",
+      "friends",
+      "new",
+      "rider",
+      "discount"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Services/Transport & Food Delivery",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:04"
+  },
+  {
+    "sender_domain": "yotpo.com",
+    "subject_keywords": [
+      "don",
+      "t",
+      "miss",
+      "chance",
+      "win",
+      "theory",
+      "gift",
+      "card"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-29T07:10:05"
+  },
+  {
+    "sender_domain": "sat.gob.gt",
+    "subject_keywords": [
+      "solicitud",
+      "con",
+      "requerimiento",
+      "de",
+      "activaci",
+      "n",
+      "cambio",
+      "de"
+    ],
+    "suggested_label_name": "Other/Docs Importantes",
+    "applied_label_name": "Other/Docs Importantes",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:05"
+  },
+  {
+    "sender_domain": "recurrente.com",
+    "subject_keywords": [
+      "tu",
+      "link",
+      "tuvo",
+      "visita",
+      "y",
+      "nadie",
+      "ha",
+      "pagado"
+    ],
+    "suggested_label_name": "Work/Personal",
+    "applied_label_name": "Work/Personal",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:06"
+  },
+  {
+    "sender_domain": "recurrente.com",
+    "subject_keywords": [
+      "tu",
+      "link",
+      "cuota",
+      "de",
+      "mantenimiento",
+      "est",
+      "listo",
+      "para"
+    ],
+    "suggested_label_name": "Work/Personal",
+    "applied_label_name": "Work/Personal",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:06"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "footwear",
+      "apparel",
+      "accessories",
+      "up",
+      "off"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-29T07:10:07"
+  },
+  {
+    "sender_domain": "muse.ai",
+    "subject_keywords": [
+      "email",
+      "now",
+      "reaches",
+      "me"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:07"
+  },
+  {
+    "sender_domain": "google.com",
+    "subject_keywords": [
+      "notification",
+      "ryanair",
+      "response",
+      "due",
+      "aviationadr",
+      "claim",
+      "ye",
+      "zdn"
+    ],
+    "suggested_label_name": "Travel",
+    "applied_label_name": "Travel",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:08"
+  },
+  {
+    "sender_domain": "email.hydeparkwinterwonderland.com",
+    "subject_keywords": [
+      "exclusive",
+      "offer",
+      "unlocked",
+      "jorge",
+      "join",
+      "us",
+      "again",
+      "free"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-29T07:10:08"
+  },
+  {
+    "sender_domain": "sat.gob.gt",
+    "subject_keywords": [
+      "solicitud",
+      "con",
+      "requerimiento",
+      "de",
+      "activaci",
+      "n",
+      "cambio",
+      "de"
+    ],
+    "suggested_label_name": "Other/Docs Importantes",
+    "applied_label_name": "Other/Docs Importantes",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:09"
+  },
+  {
+    "sender_domain": "sat.gob.gt",
+    "subject_keywords": [
+      "solicitud",
+      "con",
+      "requerimiento",
+      "de",
+      "activaci",
+      "n",
+      "cambio",
+      "de"
+    ],
+    "suggested_label_name": "Other/Docs Importantes",
+    "applied_label_name": "Other/Docs Importantes",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:10"
+  },
+  {
+    "sender_domain": "mail.interflora.dk",
+    "subject_keywords": [
+      "hvad",
+      "synes",
+      "du",
+      "om",
+      "din",
+      "seneste",
+      "ordre"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:10"
+  },
+  {
+    "sender_domain": "info.cinemark.com",
+    "subject_keywords": [
+      "cinemark",
+      "purchase",
+      "confirmation"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:11"
+  },
+  {
+    "sender_domain": "mail-id.cisco.com",
+    "subject_keywords": [
+      "activate",
+      "account"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:11"
+  },
+  {
+    "sender_domain": "sat.gob.gt",
+    "subject_keywords": [
+      "gesti",
+      "n",
+      "para",
+      "activar",
+      "agencia",
+      "virtual",
+      "av",
+      "cdfc"
+    ],
+    "suggested_label_name": "Finances",
+    "applied_label_name": "Other/Docs Importantes",
+    "accepted": false,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:12"
+  },
+  {
+    "sender_domain": "registrar.vercel.com",
+    "subject_keywords": [
+      "action",
+      "required",
+      "verify",
+      "domain",
+      "contact",
+      "information"
+    ],
+    "suggested_label_name": "Services/Servidor",
+    "applied_label_name": "Other/Automations",
+    "accepted": false,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:12"
+  },
+  {
+    "sender_domain": "updates.resend.com",
+    "subject_keywords": [
+      "welcome",
+      "resend"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:13"
+  },
+  {
+    "sender_domain": "runlimited.co",
+    "subject_keywords": [
+      "our",
+      "boxing",
+      "day",
+      "sale",
+      "live"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": true,
+    "timestamp": "2026-12-29T07:10:13"
+  },
+  {
+    "sender_domain": "updates.notion.com",
+    "subject_keywords": [
+      "new",
+      "device",
+      "logged",
+      "into",
+      "account"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:14"
+  },
+  {
+    "sender_domain": "updates.notion.com",
+    "subject_keywords": [
+      "temporary",
+      "notion",
+      "login",
+      "code"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:14"
+  },
+  {
+    "sender_domain": "updates.notion.com",
+    "subject_keywords": [
+      "new",
+      "device",
+      "logged",
+      "into",
+      "account"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:15"
+  },
+  {
+    "sender_domain": "updates.notion.com",
+    "subject_keywords": [
+      "new",
+      "device",
+      "logged",
+      "into",
+      "account"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:15"
+  },
+  {
+    "sender_domain": "recurrente.com",
+    "subject_keywords": [
+      "vecindario",
+      "ya",
+      "puede",
+      "cobrar"
+    ],
+    "suggested_label_name": "Work/Personal",
+    "applied_label_name": "Work/Personal",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:16"
+  },
+  {
+    "sender_domain": "recurrente.com",
+    "subject_keywords": [
+      "recurrente",
+      "c",
+      "digo",
+      "de",
+      "ingreso",
+      "paletapachenachos"
+    ],
+    "suggested_label_name": "Work/Personal",
+    "applied_label_name": "Work/Personal",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:16"
+  },
+  {
+    "sender_domain": "x.ai",
+    "subject_keywords": [
+      "new",
+      "login",
+      "grok",
+      "account"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:17"
+  },
+  {
+    "sender_domain": "email.grok.com",
+    "subject_keywords": [
+      "try",
+      "grok",
+      "bot",
+      "free",
+      "weeks"
+    ],
+    "suggested_label_name": "Shop/Online Services",
+    "applied_label_name": "Shop/Online Services",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:17"
+  },
+  {
+    "sender_domain": "e.sixt.co.uk",
+    "subject_keywords": [
+      "thank",
+      "joining",
+      "sixt",
+      "one"
+    ],
+    "suggested_label_name": "Services/Transport & Food Delivery",
+    "applied_label_name": "Travel",
+    "accepted": false,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:18"
+  },
+  {
+    "sender_domain": "invoices.interflora.dk",
+    "subject_keywords": [
+      "interflora",
+      "faktura",
+      "p",
+      "k",
+      "b",
+      "er",
+      "betalt"
+    ],
+    "suggested_label_name": "Shop",
+    "applied_label_name": "Shop",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:18"
+  },
+  {
+    "sender_domain": "interflora.dk",
+    "subject_keywords": [
+      "ordre",
+      "leveret"
+    ],
+    "suggested_label_name": "Familia/Bonifasi",
+    "applied_label_name": "Familia/Bonifasi",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:19"
+  },
+  {
+    "sender_domain": "amazon.co.uk",
+    "subject_keywords": [
+      "amazon",
+      "co",
+      "uk",
+      "order",
+      "invite"
+    ],
+    "suggested_label_name": "Other/Entertainment",
+    "applied_label_name": "Other/Entertainment",
+    "accepted": true,
+    "mark_read_archive": false,
+    "timestamp": "2026-12-29T07:10:19"
   }
 ]
