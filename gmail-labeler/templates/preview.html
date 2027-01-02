@@ -373,6 +373,21 @@
       const isChanged = newName !== e.target.dataset.originalName;
       e.target.classList.toggle('changed', isChanged);
 
+      // Every other row from the same sender address follows this choice
+      const address = addressOf(DATA[idx].sender);
+      if (address) {
+        document.querySelectorAll('.label-select').forEach(sel => {
+          const j = parseInt(sel.dataset.idx);
+          if (j === idx || addressOf(DATA[j].sender) !== address) return;
+          sel.value = newId;
+          DATA[j].suggestion.label_id   = newId;
+          DATA[j].suggestion.label_name = newName;
+          sel.classList.toggle('changed', newName !== sel.dataset.originalName);
+          const other = document.querySelector(`.row-check[data-idx="${j}"]`);
+          if (other && !newId) other.checked = false;
+        });
+      }
+
       // If "no label" chosen, uncheck the row
       const cb = document.querySelector(`.row-check[data-idx="${idx}"]`);
       if (cb && !newId) {
